@@ -23,11 +23,7 @@ public class BankAccount {
         this.balance += amount;
     }
     void withdraw(double amount) {
-        if (amount > this.balance) {
-            throw new ArithmeticException("Insufficient funds");
-        } else {
-            this.balance -= amount;
-        }
+        this.balance -= amount;
     }
     double getBalance() {
         return this.balance;
@@ -58,6 +54,6 @@ public class BankAccount {
         System.out.println("- Account Summary -");
         System.out.println("Name: " + this.firstName + " " + this.lastName);
         System.out.println("Account ID: " + this.accountID);
-        System.out.println("Balance: $" + this.balance);
+        System.out.println("Balance: $" + this.balance + "\n");
     }
 }
