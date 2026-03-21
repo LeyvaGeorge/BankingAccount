@@ -1,24 +1,16 @@
 public class Test {
     public static void main(String[] args) {
-        // Create a BankAccount object
-        System.out.println("-- Testing BankAccount --");
-        BankAccount John = new BankAccount();
-        John.setFirstName("John");
-        John.setLastName("Doe");
-        John.deposit(1000.0);
-        John.accountSummary();
-
-        // Create a CheckingAccount object
-        System.out.println("-- Testing CheckingAccount --");
-        CheckingAccount Doe = new CheckingAccount();
-        Doe.setFirstName("Jane");
-        Doe.setLastName("Smith");
-        Doe.deposit(500.0);
-        Doe.displayAccount();
-
+        // Create a CheckingAccount object and test its functionality
+        CheckingAccount george = new CheckingAccount();
+        george.setFirstName("George");
+        george.setLastName("Leyva");
+        george.deposit(256.35);
+        george.displayAccount();
         // Test overdraft
-        System.out.println("-- Testing Overdraft --");
-        Doe.withdraw(600.0); // This will trigger the overdraft fee
-        Doe.displayAccount();
+        george.withdraw(310.00);
+        george.displayAccount();
+    
+
+    
     }
 }

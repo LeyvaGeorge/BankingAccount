@@ -1,10 +1,10 @@
 public class CheckingAccount extends BankAccount {
     double interestRate = 0.15 ; // 15% interest rate
-    double overDraaftFee = 30.0; // $30 overdraft fee
+    double overDraftFee = 30.0; // $30 overdraft fee
 
     void processWithdrawal() {
-        System.out.println("Adding overdraft fee of $" + this.overDraaftFee);
-        super.withdraw(this.overDraaftFee);
+        System.out.println("Adding overdraft fee of $" + this.overDraftFee);
+        super.withdraw(this.overDraftFee);
     }
     
     void withdraw(double amount) {
