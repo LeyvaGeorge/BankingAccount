@@ -13,6 +13,13 @@ public class BankAccount {
         this.balance = 0.0;
     }
     // Methods
+    BankAccount(String firstName, String lastName,  double balance) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.accountID = generateAccountID();
+        this.balance = balance;
+    }
+
     //Generates a random account ID between 0 and 999999
     private int generateAccountID() {
         return (int)(Math.random() * 1000000);
