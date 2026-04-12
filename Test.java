@@ -4,13 +4,10 @@ public class Test {
         CheckingAccount george = new CheckingAccount();
         george.setFirstName("George");
         george.setLastName("Leyva");
-        george.deposit(256.35);
+        george.deposit(125.75);
         george.displayAccount();
         // Test overdraft
-        george.withdraw(310.00);
+        george.withdraw(450.00);
         george.displayAccount();
-    
-
-    
     }
 }
